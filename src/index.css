@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-black text-white overflow-x-hidden;
+}
+
+/* Gradient mesh */
+.gradient-bg {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(139,92,246,0.35), transparent 40%),
+    radial-gradient(circle at 80% 30%, rgba(59,130,246,0.35), transparent 40%),
+    radial-gradient(circle at 40% 80%, rgba(168,85,247,0.25), transparent 50%),
+    #000;
+}
+
+/* grid lines */
+.grid-overlay {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
